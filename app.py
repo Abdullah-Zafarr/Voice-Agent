@@ -443,6 +443,7 @@ else:
             st.session_state.connected = False
             st.session_state.status = "ready"
             st.session_state.pending_playback = False
+            st.session_state.last_audio = None
             st.rerun()
 
     # Render Text input only if not connected
