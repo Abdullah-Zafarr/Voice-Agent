@@ -1,0 +1,12 @@
+# .gitignore for Voice AI Agent
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.streamlit/secrets.toml
+tmp_audio_*.wav
